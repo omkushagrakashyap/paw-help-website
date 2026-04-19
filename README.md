@@ -1,5 +1,5 @@
 
-<img width="1000" height="500" alt="paws! (1)" src="https://github.com/user-attachments/assets/ee8b2cd4-9069-49bc-adb6-e72d83ede6e9" />
+<img width="2000" height="1125" alt="paws! (1)" src="https://github.com/user-attachments/assets/2782bdda-53e1-4971-b473-65c925125fd9" />
 
 # PawHelp 
 A unified platform connecting animal shelters, clinics, and pet care services across the world, making it easier to **find help, adopt pets, and support animal welfare** in your local area.
